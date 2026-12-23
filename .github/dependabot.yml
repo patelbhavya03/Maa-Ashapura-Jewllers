@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      astryx:
+        patterns: ['@astryxdesign/*', '@stylexjs/*']
+    ignore:
+      # Version 6 conflicts with the Babel version the Astryx CLI needs.
+      - dependency-name: '@vitejs/plugin-react'
+        update-types: ['version-update:semver-major']
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

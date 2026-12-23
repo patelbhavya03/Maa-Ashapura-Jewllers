@@ -1,0 +1,20 @@
+node_modules
+dist
+*.local
+
+# Secrets and keys never belong in this public repository
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local tools and logs
+.vercel
+.claude
+.taste-skill
+*.log
+.DS_Store
+Thumbs.db
