@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@astryxdesign/core": "^0.7.33",
-    "@astryxdesign/theme-neutral": "^0.7.33",
+    "@astryxdesign/core": "^0.7.36",
+    "@astryxdesign/theme-neutral": "^0.7.36",
     "@fontsource-variable/anek-latin": "^5.3.1",
     "@stylexjs/stylex": "^0.19.2",
     "react": "^19.3.1",
@@ -13,7 +13,7 @@
     "three": "^0.188.0"
   },
   "devDependencies": {
-    "@astryxdesign/cli": "^0.7.33",
+    "@astryxdesign/cli": "^0.7.36",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.188.0",
